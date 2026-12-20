@@ -49,6 +49,8 @@
 
 最新发布包：`SPMod_v0.4.6_一键安装.zip`（177,710,861 B，md5 `61470cd62353589def7ef6923f1e2f66`）。
 
+**下载**：[Releases · v0.4.6](https://github.com/fengle-cn/standard-procedures-spmod/releases/tag/v0.4.6) 附件 `SPMod_v0.4.6_Install.zip`（即一键安装包，GitHub 附件名仅支持英文数字，所以用英文名）。
+
 1. 解压压缩包到任意文件夹（不要在压缩包内直接双击）。
 2. **关闭游戏**。
 3. 双击 `一键安装.bat`（会自动找 Steam 游戏目录；也可手动：`powershell -ExecutionPolicy Bypass -File .\install.ps1 -GameDir "你的游戏目录"`）。
@@ -62,7 +64,7 @@
 | SPMod v0.4.6 `Standard_Procedures.pck`（337,242,779 B） | `b2c57b109926e743163b5d2afa347f6a` |
 | SPMod v0.4.6 一键安装包 zip（177,710,861 B） | `61470cd62353589def7ef6923f1e2f66` |
 
-> 说明：`Standard_Procedures.pck`（约 337 MB）与一键安装 zip（约 178 MB）超过 GitHub 单文件 100 MB 上限，因此不在本仓库中；本仓库归档的是版本记录、数据表、使用说明、安装脚本与宣传词。
+> 说明：`Standard_Procedures.pck`（约 337 MB）与一键安装 zip（约 178 MB）超过 GitHub 普通仓库单文件 100 MB 上限，因此不进仓库代码树；一键安装包已放在 Release 附件里：<https://github.com/fengle-cn/standard-procedures-spmod/releases/tag/v0.4.6>（附件名 `SPMod_v0.4.6_Install.zip`，169.5 MB，sha256 `0b77bc006303890c4bf8cda7e808b074f31d7390e96c7c557c6c8076243d7170`）。本仓库代码树归档的是版本记录、数据表、使用说明、安装脚本与宣传词。
 
 ---
 
